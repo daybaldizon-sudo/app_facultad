@@ -105,4 +105,4 @@ def delete_profesor(
     
     # 5. Devolvemos la respuesta
     #return ProfesorCreateOut(idProfesor=db_profesor.idProfesor, nombreDescriptivo=db_profesor.nombreDescriptivo,nAsignaturas=db_profesor.nAsignaturas)
-    return db_profesor
+    return db_profesor# Endpoint de búsqueda actualizado
